@@ -1,1 +1,1 @@
-UML: ![Test](http://prntscr.com/nmkcre)
+UML Diagram: http://prntscr.com/nmkcre
