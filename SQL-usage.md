@@ -1,3 +1,4 @@
+```kotlin
 package de.skyepic.skyepicsystem
 
 import net.darkdevelopers.darkbedrock.darkness.general.databases.sql.SQL
@@ -63,3 +64,4 @@ class SQLExample(dataFolder: File) {
     }
 
 }
+```
