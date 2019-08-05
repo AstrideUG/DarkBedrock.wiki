@@ -16,7 +16,7 @@ class SQLExample(dataFolder: File) {
         sql.updateSync("""CREATE TABLE IF NOT EXITS $tableName (
     uuid VARCHAR(36) NOT NULL,
     name VARCHAR(16) NOT NULL,
-    ip VARCHAR(15) NOT NULL, //255.255.255.255
+    ip VARCHAR(15) NOT NULL,
     PRIMARY KEY (uuid)
 );""")
 
