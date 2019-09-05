@@ -1,5 +1,5 @@
 ```kotlin
-package de.skyepic.skyepicsystem
+package com.example
 
 import net.darkdevelopers.darkbedrock.darkness.general.databases.sql.SQL
 import net.darkdevelopers.darkbedrock.darkness.general.functions.toConfigData
